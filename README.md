@@ -27,7 +27,7 @@ J’aime donner forme aux idées : une interface à utiliser, un outil qui simpl
 | :--- | :--- | :--- |
 | **[TAP IN](https://github.com/AmelieThai/tap-in-filament-stock)** | Gérer des bobines de filament et scanner leurs codes depuis un téléphone. | Python · Impression 3D |
 | **[Badge Generator](https://github.com/AmelieThai/badge_generator)** | Transformer un logo SVG en badge personnalisé, prêt à imprimer en 3MF. | React · Flask · OpenSCAD |
-| **[Parcours code](https://github.com/AmelieThai/parcours-code)** | Rétrospective pédagogique 2018–2026 : 91 exercices et mini-projets du lycée au cycle ingénieur. | Python · OCaml · C |
+| **[Parcours code](https://github.com/AmelieThai/parcours-code)** | Rétrospective pédagogique 2018–2026 : 181 ateliers et mini-projets, développés en 902 étapes de code, tests et documentation. | Python · OCaml · C |
 
 ### Dans ma boîte à outils
 
