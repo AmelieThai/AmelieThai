@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="thamagicube — Du code aux objets">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#141224"/><stop offset="1" stop-color="#26213c"/></linearGradient><linearGradient id="accent" x2="1" y2="1"><stop stop-color="#c4b5fd"/><stop offset="1" stop-color="#67e8f9"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern></defs>
+<rect width="1280" height="360" rx="24" fill="url(#bg)"/><rect width="1280" height="360" rx="24" fill="url(#grid)"/>
+<circle cx="1150" cy="45" r="185" fill="#a78bfa" opacity=".06"/>
+<text x="76" y="85" fill="#c4b5fd" font-family="monospace" font-size="15" letter-spacing="4">CODE / DESIGN / MAKE</text>
+<text x="72" y="180" fill="#f5f3ff" font-family="Arial, sans-serif" font-weight="700" font-size="76" letter-spacing="-3">thamagicube</text>
+<text x="77" y="233" fill="#c8c2d8" font-family="Arial, sans-serif" font-size="25">Du code aux objets.</text>
+<path d="M78 280H175" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+<g transform="translate(990 175)" fill="none" stroke="url(#accent)" stroke-width="3" stroke-linejoin="round"><path d="M0-80 80-35 80 55 0 100-80 55-80-35Z"/><path d="M-80-35 0 10 80-35M0 10V100M0-80V10"/><path d="M-40-57 40-12 40 78M40-57-40-12-40 78" opacity=".3"/></g>
+<text x="1190" y="310" fill="#c4b5fd" font-family="Arial, sans-serif" font-size="30">✦</text>
+</svg>
