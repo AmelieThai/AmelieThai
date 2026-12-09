@@ -34,6 +34,17 @@ J’aime donner forme aux idées : une interface à utiliser, un outil qui simpl
 **Backend** &nbsp; Python · Flask  
 **Fabrication** &nbsp; OpenSCAD · SVG · Impression 3D
 
+### Le calendrier en mouvement
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AmelieThai/AmelieThai/output/snake-dark.svg" />
+    <img alt="Un serpent violet et cyan parcourt mon calendrier de contributions GitHub" src="https://raw.githubusercontent.com/AmelieThai/AmelieThai/output/snake.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center"><sub>Animation des contributions publiques · Mise à jour quotidienne ✦</sub></p>
+
 ---
 
 <p align="center"><sub>Imaginer. Coder. Fabriquer. Recommencer. ✦</sub></p>
